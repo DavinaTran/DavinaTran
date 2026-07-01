@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-#Tools and Tech
+### Tools and Tech
 - Xcode: SwiftUI + Swiftcode
 - Android Studio:  Jetpack Compose + Kotlin
 - Figma
