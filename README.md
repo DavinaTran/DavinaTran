@@ -1,9 +1,3 @@
-## Hi there 👋
-
-### Tools and Tech
-- Xcode: SwiftUI + Swiftcode
-- Android Studio:  Jetpack Compose + Kotlin
-
 # Hi there 👋
 
 I am a Programming and System Architecture student in Oslo, graduating in Summer 2027. 
