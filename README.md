@@ -3,7 +3,6 @@
 ### Tools and Tech
 - Xcode: SwiftUI + Swiftcode
 - Android Studio:  Jetpack Compose + Kotlin
-- Figma
 <!--
 **DavinaTran/DavinaTran** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
