@@ -18,7 +18,7 @@ I am a Programming and System Architecture student in Oslo, graduating in Summer
 * **Methodologies & DevOps:** Agile/Scrum, CI/CD Pipelines, Git & Team Collaboration Tools
 
 ---
-📫 **Let's connect!** Reach out to me on [LinkedIn](www.linkedin.com/in/davina-tran-bb9a47297) if you want to chat about tech, design, or new startup ideas!
+📫 **Let's connect!** Reach out to me on [LinkedIn]www.linkedin.com/in/davina-tran-bb9a47297 if you want to chat about tech, design, or new startup ideas!
 
 <!--
 **DavinaTran/DavinaTran** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
